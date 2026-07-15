@@ -1,1 +1,2 @@
-All analysis was i created in santai time
+# DUMP but not DUMB 
+> This is repository created in space time (_bored_) so take it easy and enjoy the insight. 
